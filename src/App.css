@@ -1,0 +1,47 @@
+:root {
+
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  --color-coffee-50: #FDFCFB;
+  --color-coffee-100: #F5F2EF;
+  --color-coffee-200: #EBE6E1;
+  --color-coffee-300: #D8D0C7;
+  --color-coffee-400: #9E9488;
+  --color-coffee-500: #807568;
+  --color-coffee-600: #61574C;
+  --color-coffee-700: #453C33;
+  --color-coffee-800: #2B2620;
+  --color-coffee-900: #1A1612;
+
+  --color-forest-500: #4A6741;
+  --color-forest-600: #3A5233;
+  --color-forest-700: #2C3E27;
+  --color-forest-800: #1F2B1C;
+  --color-forest-900: #131A11;
+}
+
+.no-scrollbar {
+  scrollbar-width: none; 
+  -ms-overflow-style: none; 
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none; 
+}
+
+body {
+  background-color: var(--color-coffee-50);
+  color: var(--color-coffee-900);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+ul, li{
+  list-style: none;
+}

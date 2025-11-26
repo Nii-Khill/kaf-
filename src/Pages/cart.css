@@ -1,0 +1,176 @@
+.cart-container {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 30px;
+  width: 100%;
+  margin: 40px auto;
+}
+
+.cart-items {
+  width: 50%;
+  height: fit-content;
+  background: var(--color-coffee-50);
+  padding: 25px;
+  border-radius: 12px;
+  
+  
+}
+
+.cart-summary {
+  width: 20%;
+  height: fit-content;
+  background: var(--color-coffee-50);
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border: 1px solid rgba(0,0,0,0.15);
+  margin-right: 20px;
+}
+
+.items {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.items:last-child {
+  border-bottom: none;
+}
+
+.items img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.item-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn button {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  border: none;
+  background: #111;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn button:hover {
+  background: #444;
+}
+
+.quantity,
+.price {
+  font-size: 16px;
+font: bold;
+}
+
+
+
+
+.cart-summary h2 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.cart-summary p {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+}
+
+.checkout-btn {
+  padding: 12px;
+  background: #111;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.checkout-btn:hover {
+  background: #444;
+}
+
+.empty-cart {
+  width: 100%;
+  padding: 80px ;
+  color: #333;
+  font-family: inherit;
+}
+
+.empty-cart h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.empty-cart p {
+  font-size: 18px;
+  opacity: 0.7;
+}
+.remove-btn {
+  background: #ffffff;           
+  border: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: all 0.25s ease;
+}
+
+.remove-btn:hover {
+  background: #f5c2c7;           
+  transform: scale(1.05);
+}
+
+.remove-btn:active {
+  transform: scale(0.95);
+}
+
+.remove-item {
+  width: 20px;
+  height: 20px;
+  color: #a30015;                
+  transition: color 0.25s ease;
+}
+
+.remove-btn:hover .remove-item {
+  color: #7a0010;
+}
+
+
+@media (max-width: 768px) {
+  .cart-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .cart-summary {
+    width: 100%;
+    margin-top: 20px;
+  }
+}

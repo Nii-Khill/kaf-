@@ -1,0 +1,74 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 2rem; 
+  text-align: center;
+  background-color: var(--color-coffee-50); 
+  margin: 0;
+  min-height: 70vh;
+}
+
+
+
+.home-container-information p:first-of-type {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 1rem; 
+  font-weight: bold;
+  color: #78716c; 
+  margin-right: 20px;
+  text-align: center;
+
+}
+
+.home-container-information h1 {
+  font-size: 2.25rem; 
+  line-height: 1.2;
+  font-weight: bold;
+  color: #1c1917; 
+  margin-bottom: 1.5rem;
+}
+
+.home-container-information h1 .sub {
+  color: #78716c;
+}
+
+.home-container-information p:last-of-type {
+  font-size: 1.125rem; 
+  line-height: 1.75rem;
+  color: #57534e; 
+}
+.home-btn {
+  margin: 0 auto;
+  display: block;
+  padding: 0.9rem 1.2rem;
+  background-color: #1c1917;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.home-btn:hover {
+  background-color: #57534e;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.home-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+
+@media (min-width: 640px) {
+  .home-container-information h1 {
+    font-size: 3.75rem; 
+  }
+}

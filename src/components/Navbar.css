@@ -1,0 +1,132 @@
+
+.navbar {
+  position: relative;        
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; 
+  padding: 0.8rem 2rem;
+  background-color: var(--color-coffee-50);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-center {
+  position: static;            
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  margin-left: 2rem; 
+       
+    
+     
+}
+
+.navbar-right {
+  margin-left: auto;           
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+}
+
+
+.navbar-logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--color-coffee-900);
+  font-weight: bold;
+  font-size: 1.2rem;
+  gap: 0.5rem;
+}
+
+.navbar-logo-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.navbar-item a {
+  text-decoration: none;
+  color: var(--color-coffee-900);
+  transition: color 0.2s ease-in-out;
+  font-weight: 800;
+}
+
+.navbar-item a:hover {
+  color: var(--color-forest-800);
+}
+
+.navbar-right a {
+  color: var(--color-coffee-900);
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-cart-icon {
+  width: 24px;
+  height: 24px;
+  transition: color 0.2s ease;
+}
+
+.navbar-cart-icon:hover {
+  color: var(--color-forest-500);
+}
+
+.bag-num {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: var(--color-forest-900);
+  color: white;
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  width: 18px;
+  height: 18px;
+  color: var(--color-coffee-700);
+  pointer-events: none;
+}
+
+.search-input {
+  padding: 8px 12px 8px 40px;
+  border: 1px solid var(--color-coffee-200);
+  border-radius: 20px;
+  background: var(--color-coffee-25);
+  font-size: 0.9rem;
+  font-family: var(--font-sans);
+  color: var(--color-coffee-900);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: var(--color-forest-500);
+}
+
+@media (max-width: 768px) {
+  .navbar-center { display: none; }
+  .search-input { width: 120px; }
+}
